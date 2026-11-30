@@ -10,24 +10,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" />
-    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-BO8FDays.js"></script>
+    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-DwruhNCU.js"></script>
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/lenis-CYo8HTSz.js">
-    <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-PuXIbCdw.js">
+    <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-CSZvqDAX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/RoomEnvironment-DhPbuxG9.js">
-    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-Csl2xejX.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-D0NLVepK.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-Ci8d5FTo.css">
   </head>
   <body class="ax">
     <!-- Top bar -->
-    <header class="bar">
-      <a class="bar-id" href="#top"><i></i>ASTREIA / T1</a>
-      <span class="bar-clock"><span>LEO, </span><b data-clock>--:--:--</b></span>
-      <nav class="bar-links" aria-label="Main">
-        <a data-v2="tessera/" href="tessera/">The station</a><a data-v2="thor/" href="thor/">The vehicle</a><a href="#mission">In orbit</a><a data-v2="opera/" href="opera/">Software</a><a data-v2="contact/" href="contact/">Contact</a>
-      </nav>
-      <span class="bar-ticks" aria-hidden="true"></span>
-      <a class="bar-cta" data-v2="contact/" href="contact/"><i></i>Book a flight <b>↗</b></a>
-    </header>
+    <header class="nav" data-theme="dark"></header>
 
     <!-- 3D stage (fixed, behind both drone acts) -->
     <canvas class="stage" aria-hidden="true"></canvas>
@@ -36,12 +29,13 @@
     <main id="top">
       <!-- ============ ACT 1: TESSERA (light) ============ -->
       <section class="act act-1" data-act="tessera">
-        <div class="wordmark" aria-hidden="true">ASTREIA</div>
+        <img class="hero-earth" src="/astreia-preview/v2img/earth.webp" alt="" aria-hidden="true" />
+        <div class="wordmark" aria-hidden="true"><img src="/astreia-preview/brand/v3_icon_letter_white.svg" alt="" /></div>
         <div class="ruler" aria-hidden="true"><i></i></div>
 
         <div class="ch ch-intro" data-ch="intro">
           <div class="intro-copy">
-            <p class="mono"><i class="dot"></i>T-1 / Tessera orbital lab</p>
+            <p class="mono">Tessera-1 <span>/ Orbital lab</span></p>
             <h1>Runs your experiment in orbit. Still working when you are asleep.</h1>
             <a class="btn-o" href="#station"><i></i>Explore the station <b>→</b></a>
           </div>
@@ -54,7 +48,7 @@
 
         <div class="ch" id="station" data-ch="station">
           <article class="panel panel-r">
-            <p class="mono"><i class="dot"></i>01 / Station</p>
+            <p class="mono">Tessera <span>/ Station</span></p>
             <h2>Built to work alone.</h2>
             <p>Tessera holds your experiment in orbit and runs it every hour of the year. No crew to schedule, no queue for time on a station.</p>
             <ul class="mono"><li>Autonomous, 24/7</li><li>Real-time data to your lab</li><li>Serviced by Thor, flight after flight</li></ul>
@@ -63,7 +57,7 @@
 
         <div class="ch" data-ch="anatomy">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>02 / Anatomy</p>
+            <p class="mono">Tessera <span>/ Anatomy</span></p>
             <h2>Five systems. Nobody on board.</h2>
             <p>Power, robotics, a crystallization cell, a bioreactor and a universal dock. Everything else is in service of those five.</p>
           </article>
@@ -71,7 +65,7 @@
 
         <div class="ch" data-ch="power">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>03 / Power</p>
+            <p class="mono">Tessera <span>/ Power</span></p>
             <h2>Every hour of the year.</h2>
             <p>Two long solar wings keep the lab running through every orbit, so a run never waits for daylight or a crew shift.</p>
             <ul class="mono"><li>Two deployable solar wings</li><li>Continuous operation</li><li>8,640 hours a year of lab time</li></ul>
@@ -80,7 +74,7 @@
 
         <div class="ch" data-ch="make">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>04 / Manufacturing</p>
+            <p class="mono">Tessera <span>/ Manufacturing</span></p>
             <h2>Where gravity stops getting in the way.</h2>
             <p>Without sedimentation or convection, crystals grow larger and more uniform, fibers draw cleaner and tissues form in three dimensions.</p>
             <ul class="mono"><li>Crystallization cell</li><li>Bioreactor in true suspension</li><li>Materials, fibers, films</li></ul>
@@ -89,7 +83,7 @@
 
         <div class="ch" data-ch="control">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>05 / Control</p>
+            <p class="mono">Tessera <span>/ Control</span></p>
             <h2>It runs the protocol. You change it.</h2>
             <p>AI-driven robotics execute your protocol, adjust between runs and stream every reading back to Earth as it happens.</p>
             <ul class="mono"><li>Robotic handling</li><li>Protocol updates between runs</li><li>Live telemetry via OPERA</li></ul>
@@ -98,7 +92,7 @@
 
         <div class="ch ch-last" data-ch="dock">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>06 / Dock</p>
+            <p class="mono">Tessera <span>/ Dock</span></p>
             <h2>One port. Every flight.</h2>
             <p>A universal dock where Thor arrives with new samples and leaves with finished product, as often as you need to iterate.</p>
           </article>
@@ -118,7 +112,7 @@
               <path class="dial-arc dial-arc-r" d="M480 470 A 230 230 0 0 0 300 70" pathLength="1"/>
             </svg>
             <div class="dial-center">
-              <p class="mono dial-kicker"><span class="tag">The loop</span> Tessera + Thor</p>
+              <p class="mono dial-kicker">Solution <span>/ The loop</span></p>
               <b class="dial-num" data-dial-num>0</b>
               <p class="mono dial-unit" data-dial-unit>hr / yr</p>
               <p class="dial-note" data-dial-note>Every hour of the year, autonomous.</p>
@@ -132,7 +126,7 @@
       <!-- ============ SYSTEMS / FOCUS (dark) ============ -->
       <section class="systems" data-dark>
         <div class="sys-head">
-          <p class="mono"><i class="dot"></i>02 / What you get</p>
+          <p class="mono">Solution <span>/ What you get</span></p>
         </div>
         <div class="viewfinder" data-focus>
           <img src="/astreia-preview/v2img/tessera-orbit.webp" alt="Tessera in orbit" />
@@ -151,7 +145,7 @@
       <!-- ============ ORBIT MAP (light) ============ -->
       <section class="map" id="mission">
         <div class="map-head">
-          <p class="mono"><span class="tag tag-d">Mission</span> Round trip</p>
+          <p class="mono">Mission <span>/ Round trip</span></p>
           <h2>Mapped in orbit, phase by phase.</h2>
         </div>
         <p class="map-side">One round trip, from the launch pad to your bench. Hover the pins to see what happens at each phase.</p>
@@ -175,7 +169,7 @@
       <section class="numbers" data-dark>
         <div class="num-pin">
           <img src="/astreia-preview/v2img/thor-sky.webp" alt="Thor during reentry" />
-          <p class="mono num-head"><span class="tag">03 / The vehicle</span> The spec was written by the payload</p>
+          <p class="mono num-head">Thor <span>/ The spec was written by the payload</span></p>
           <div class="num-l"><p class="mono">Downmass per flight</p><b data-odo-to="50">0</b><span class="mono">kg</span></div>
           <div class="num-r"><p class="mono">Round trips per year</p><b data-odo-to="24">0</b></div>
         </div>
@@ -185,23 +179,23 @@
       <section class="act act-2" data-act="thor" id="thor">
         <div class="ch" data-ch="thor-intro">
           <article class="panel panel-l">
-            <p class="mono"><i class="dot"></i>07 / Thor XR-1</p>
+            <p class="mono">Thor <span>/ Return vehicle</span></p>
             <h2>One vehicle. Up and back.</h2>
             <p>Thor takes your samples to Tessera and brings finished product home, on a schedule you can plan around.</p>
             <ul class="mono"><li>Sealed payload cassette</li><li>Docks to Tessera's universal port</li><li>Ocean recovery within hours</li></ul>
           </article>
         </div>
         <div class="ch" data-ch="thor-bay">
-          <article class="panel panel-l"><p class="mono"><i class="dot"></i>07.1 / Payload bay</p><h2>Your samples, sealed.</h2><p>Cassettes are loaded on the ground and stay sealed from the pad to the dock and back to your bench.</p></article>
+          <article class="panel panel-l"><p class="mono">Thor <span>/ Payload bay</span></p><h2>Your samples, sealed.</h2><p>Cassettes are loaded on the ground and stay sealed from the pad to the dock and back to your bench.</p></article>
         </div>
         <div class="ch" data-ch="thor-shield">
-          <article class="panel panel-l"><p class="mono"><i class="dot"></i>07.2 / Heat shield</p><h2>Built for the way down.</h2><p>The shield carries the payload through reentry heating so what was made in orbit arrives intact.</p></article>
+          <article class="panel panel-l"><p class="mono">Thor <span>/ Heat shield</span></p><h2>Built for the way down.</h2><p>The shield carries the payload through reentry heating so what was made in orbit arrives intact.</p></article>
         </div>
         <div class="ch" data-ch="thor-avionics">
-          <article class="panel panel-l"><p class="mono"><i class="dot"></i>07.3 / Avionics</p><h2>Flies itself to the dock.</h2><p>Guidance and navigation for rendezvous, docking and a precise return corridor.</p></article>
+          <article class="panel panel-l"><p class="mono">Thor <span>/ Avionics</span></p><h2>Flies itself to the dock.</h2><p>Guidance and navigation for rendezvous, docking and a precise return corridor.</p></article>
         </div>
         <div class="ch ch-last" data-ch="thor-chute">
-          <article class="panel panel-l"><p class="mono"><i class="dot"></i>07.4 / Recovery</p><h2>A soft landing at sea.</h2><p>A parafoil slows Thor for splashdown and a recovery team brings the payload ashore within hours.</p></article>
+          <article class="panel panel-l"><p class="mono">Thor <span>/ Recovery</span></p><h2>A soft landing at sea.</h2><p>A parafoil slows Thor for splashdown and a recovery team brings the payload ashore within hours.</p></article>
         </div>
       </section>
 
@@ -210,7 +204,7 @@
         <img src="/astreia-preview/v2img/ocean.webp" alt="Thor recovered at sea" />
         <span class="mono corner c-tl">Recovery zone · Live</span><span class="mono corner c-bl">Thor XR-1 · Splashdown</span>
         <article class="panel panel-r">
-          <p class="mono"><i class="dot"></i>08 / Ready</p>
+          <p class="mono">Mission <span>/ Ready</span></p>
           <h2>Closed up. Cleared to fly.</h2>
           <p>One cassette in, one round trip, finished product back on your bench.</p>
           <a class="btn-o btn-o-dark" data-v2="contact/" href="contact/"><i></i>Plan a mission <b>→</b></a>
@@ -229,7 +223,7 @@
       <!-- ============ THE MATHS (dark) ============ -->
       <section class="compare" data-dark>
         <div class="cmp-l">
-          <p class="mono"><i class="dot"></i>05 / The maths</p>
+          <p class="mono">Why now <span>/ Launch cost</span></p>
           <h2>Research at orbital speed. Access to space became 54× cheaper.</h2>
           <p class="mono cmp-cap">Launch cost to low Earth orbit ($ / kg)</p>
           <ul class="cmp-rows">
@@ -251,7 +245,7 @@
       <section class="closing" data-dark>
         <img src="/astreia-preview/v2img/earth.webp" alt="" />
         <div class="closing-copy">
-          <p class="mono">06 / Next station</p>
+          <p class="mono">Contact <span>/ Join the mission</span></p>
           <h2>Building the next generation of orbital labs<span>.</span></h2>
           <p>Tessera-1 is in development. Tell us what you want to fly and we'll scope the campaign with you.</p>
           <a class="btn-o" data-v2="contact/" href="contact/"><i></i>Book a flight <b>→</b></a>
@@ -266,7 +260,7 @@
         <div><p class="mono">Contact</p><a class="mono" href="mailto:contact@astreia.space">contact@astreia.space</a><a data-v2="contact/" href="contact/">Join the mission</a></div>
         <div><p class="mono">Backed by</p><span>Onshape · NVIDIA Inception</span><span>AWS Startups · Nucleate</span></div>
       </div>
-      <div class="foot-word" aria-hidden="true">ASTREIA</div>
+      <div class="foot-word" aria-hidden="true"><img src="/astreia-preview/brand/v3_icon_letter_white.svg" alt="" /></div>
       <div class="foot-base mono"><span>© 2026 Astreia</span><span><a data-v2="privacy-policy/" href="privacy-policy/">Privacy</a> · <a data-v2="terms-of-service/" href="terms-of-service/">Terms</a></span><span>Orbit, for all mankind</span></div>
     </footer>
   </body>
