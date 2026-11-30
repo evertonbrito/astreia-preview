@@ -69,3 +69,19 @@ body.v2 :is(.btn.btn-solid, .nav-cta, .ui-action):focus-visible {
     transform: none;
   }
 }
+
+/* The navigation highlight follows the same radius as the other controls. */
+body.v2 .mm-pill { border-radius: var(--ui-radius); }
+body.v2 .mm-btn { gap: 8px; border-radius: var(--ui-radius); }
+body.v2 .mm-btn .mm-chev { flex: 0 0 12px; width: 12px; height: 12px; }
+body.v2 .nav.on-dark .mm-btn { color: #d9ddd9; }
+body.v2 .nav.on-paper .mm-btn { color: #414441; }
+body.v2 .nav.on-dark .mm-item:hover .mm-btn,
+body.v2 .nav.on-dark .mm-btn[aria-expanded="true"] { color: #fff; }
+body.v2 .nav.on-paper .mm-item:hover .mm-btn,
+body.v2 .nav.on-paper .mm-btn[aria-expanded="true"] { color: var(--ui-ink); }
+body.v2 .nav.on-paper .mm-pill { background: #080a0914; }
+
+@media (prefers-reduced-motion: reduce) {
+  body.v2 :is(.mm-pill, .mm-btn, .mm-chev) { transition: none; }
+}
