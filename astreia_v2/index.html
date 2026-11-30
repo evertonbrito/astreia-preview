@@ -7,12 +7,12 @@
     <title>Astreia — Orbital infrastructure for R&amp;D and manufacturing</title>
     <meta name="description" content="Tessera runs your experiment in orbit around the clock. Thor flies it up and brings it home. Orbital infrastructure for R&D and manufacturing in microgravity." />
     <link rel="icon" href="/astreia-preview/brand/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-DBvEc8bQ.js"></script>
+    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-tIRe6l8t.js"></script>
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/lenis-CYo8HTSz.js">
-    <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-qTnhz33a.js">
+    <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-BguL0GC-.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/RoomEnvironment-DDZXfGlg.js">
-    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-Crbx8xhw.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-BSnZukjI.css">
   </head>
   <body class="v2">
     <header class="nav" data-theme="dark"></header>
@@ -44,20 +44,20 @@
       </section>
 
       <!-- 01 / PROBLEM -->
-      <section class="s s-paper problem" data-hud="01" data-label="The problem">
+      <section class="s s-dark problem" data-hud="01" data-label="The problem">
         <div class="wrap">
-          <p class="kicker">01 / The problem</p>
-          <h2 class="statement" data-split>Microgravity changes how things form. Getting there still takes months.</h2>
-          <p class="statement-sub" data-reveal>Not with us.</p>
-          <div class="versus" data-reveal>
-            <div class="vs-col">
-              <p class="vs-head">Crewed station today</p>
-              <ul><li><b>~1 day</b><span>of crew time per company, per year</span></li><li><b>2×</b><span>chances a year to test a change</span></li><li><b>Delayed</b><span>data reaches you after the flight</span></li><li><b>2030</b><span>the ISS deorbits</span></li></ul>
-            </div>
-            <div class="vs-col vs-us">
-              <p class="vs-head">Astreia</p>
-              <ul><li><b>8,640 hr</b><span>every hour of the year, autonomous</span></li><li><b>24×</b><span>round trips a year</span></li><li><b>Real time</b><span>data streamed from your run</span></li><li><b>Recurring</b><span>from one-off missions to production</span></li></ul>
-            </div>
+          <p class="kicker">Problem <span>/ Orbital labs</span></p>
+          <h2 class="title wide" data-split>On the ISS, research teams compete for crew time.<br>Back on Earth, they wait months for samples.</h2>
+          <div class="year" data-reveal>
+            <p class="cap">One year on the ISS, per company</p>
+            <div class="year-row"><div class="pix pix-year" data-n="365" data-on="1"></div><div class="year-note"><b class="num">25<small>hr</small></b><p>of astronaut time per company, per year. About one day.</p></div></div>
+          </div>
+          <div class="cards cards-5" data-reveal>
+            <article class="card"><p class="cap">Expensive</p><p class="sub">25 hours × $130K</p><div class="pix" data-n="25" data-cols="5"></div><b class="num">$130K</b><p>per hour of astronaut time.</p></article>
+            <article class="card"><p class="cap">Payload available</p><p class="sub">35 of 125 kg</p><div class="pix" data-n="125" data-on="35" data-cols="25"></div><b class="num">35<small>kg</small></b><p>per company per year. 125 kg for the whole station.</p></article>
+            <article class="card"><p class="cap">Iteration</p><p class="sub">Rare flights</p><div class="pix" data-n="2" data-cols="2"></div><b class="num">2×</b><p>Teams get just two chances a year to test changes in orbit.</p></article>
+            <article class="card"><p class="cap">No infrastructure</p><p class="sub">ISS, 2000–2030</p><div class="track"><i></i></div><b class="num">2030</b><p>The ISS deorbits. No successor is flying yet.</p></article>
+            <article class="card"><p class="cap">Data delay</p><p class="sub">Run → data</p><div class="track dotted"><i></i></div><b class="num">Delayed</b><p>No real-time data. Results reach you late.</p></article>
           </div>
         </div>
       </section>
@@ -65,25 +65,21 @@
       <!-- 02 / THE LOOP -->
       <section class="s s-dark loop" id="loop" data-hud="02" data-label="The Loop" data-pin style="--len:300vh">
         <div class="pin">
-          <p class="giant loop-giant" aria-hidden="true">LOOP</p>
           <div class="loop-head">
-            <p class="kicker">02 / The Loop</p>
+            <p class="kicker">Solution <span>/ The loop</span></p>
             <h2 class="title">One station. One vehicle. A loop that never stops.</h2>
           </div>
-          <svg class="loop-svg" viewBox="0 0 1200 700" aria-hidden="true">
-            <path class="loop-orbit" d="M600 120 C 900 120 1040 240 1040 330 C 1040 420 900 470 600 470 C 300 470 160 420 160 330 C 160 240 300 120 600 120 Z" />
-            <path class="loop-path" pathLength="1" d="M300 690 C 260 520 300 420 420 330 C 500 270 560 250 600 250 C 640 250 700 270 780 330 C 900 420 940 520 900 690" />
-            <path class="loop-earth" d="M-40 760 Q 600 560 1240 760" />
-          </svg>
           <ol class="loop-steps">
-            <li data-step="0"><span>Thor · Up</span><b>Your samples fly to orbit.</b></li>
-            <li data-step="1"><span>Tessera · In orbit</span><b>Runs your experiment 24/7. No crew.</b></li>
-            <li data-step="2"><span>Thor · Down</span><b>50 kg back to your lab.</b></li>
+            <li data-step="0"><span>01</span><div><b>Thor · Up</b><p>Your samples fly to orbit.</p></div></li>
+            <li data-step="1"><span>02</span><div><b>Tessera · In orbit</b><p>Runs your experiment 24/7. No crew.</p></div></li>
+            <li data-step="2"><span>03</span><div><b>Thor · Down</b><p>50 kg back to your lab.</p></div></li>
           </ol>
-          <div class="loop-stats">
-            <div><b data-count="8640">0</b><span>hr / yr of lab time</span></div>
-            <div><b data-count="50">0</b><span>kg per flight</span></div>
-            <div><b data-count="48">0</b><span>loops a year per Tessera</span></div>
+          <div class="loop-stats card">
+            <p class="cap">Run time per customer per year</p>
+            <div class="ls-main"><b class="num"><span data-count="8640">0</span><small>hr</small></b><p>Every hour of the year. The ISS gives you about one day.</p></div>
+            <div class="ls-row"><b class="num"><span data-count="50">0</span><small>kg</small></b><p>Per flight. 24 flights a year.</p></div>
+            <div class="ls-row"><b class="num"><span data-count="48">0</span></b><p>Loops a year per Tessera.</p></div>
+            <div class="ls-row"><b class="num">Real time</b><p>Data from your experiment.</p></div>
           </div>
         </div>
       </section>
@@ -91,9 +87,8 @@
       <!-- 03 / TESSERA ANATOMY -->
       <section class="s s-dark anatomy" id="tessera" data-hud="03" data-label="Tessera" data-pin style="--len:500vh">
         <div class="pin">
-          <p class="giant anat-giant" aria-hidden="true">TESSERA</p>
           <div class="anat-head">
-            <p class="kicker">03 / Anatomy</p>
+            <p class="kicker">Solution <span>/ Only us</span></p>
             <h2 class="title">The only station with AI-powered robotic manufacturing and a universal dock.</h2>
           </div>
           <div class="part-tag" aria-hidden="true"><i></i><span></span></div>
@@ -112,7 +107,7 @@
       <section class="s s-dark mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:700vh">
         <div class="pin">
           <div class="mis-head">
-            <p class="kicker">04 / The mission</p>
+            <p class="kicker">Mission <span>/ Round trip</span></p>
             <h2 class="title">From the factory floor to orbit, and back to your lab.</h2>
           </div>
           <div class="mis-rail">
@@ -133,18 +128,18 @@
       <section class="s s-dark thor" id="thor" data-hud="05" data-label="Thor" data-pin style="--len:260vh">
         <div class="pin">
           <div class="thor-copy">
-            <p class="kicker">05 / Thor XR-1</p>
+            <p class="kicker">Product <span>/ Thor</span></p>
             <h2 class="title">The ride home.</h2>
             <p class="lede">A reusable return vehicle that carries samples up and brings product down, on a schedule you can plan around.</p>
           </div>
-          <dl class="spec thor-spec"><dt>Thor XR-1 / Spec sheet</dt><dd>50 kg up · 50 kg down</dd><dd>24 round trips / yr</dd><dd>Ocean recovery within hours</dd></dl>
+          <div class="card thor-spec"><p class="cap">03 · Downmass</p><p class="sub">Ride home</p><b class="num">50<small>kg</small></b><p>back to your lab, every flight.</p><footer><span>Round trips</span><span>24 / yr</span></footer></div>
         </div>
       </section>
 
       <!-- 06 / MICROGRAVITY -->
-      <section class="s s-paper proof" data-hud="06" data-label="Microgravity">
+      <section class="s s-dark proof" data-hud="06" data-label="Microgravity">
         <div class="wrap">
-          <p class="kicker">06 / Why orbit</p>
+          <p class="kicker">Proof <span>/ Microgravity</span></p>
           <h2 class="title" data-split>Gravity is a hidden constraint in manufacturing.</h2>
           <p class="lede" data-reveal>Remove it, and things form differently: no sedimentation, no convection, no container walls pressing in.</p>
           <div class="proof-pair" data-reveal>
@@ -152,11 +147,11 @@
             <figure><img src="/astreia-preview/v2img/crystal-orbit.webp" alt="Larger, thicker crystals grown in microgravity" /><figcaption><b>Orbit · microgravity</b>Larger, thicker crystals</figcaption></figure>
           </div>
           <p class="source" data-reveal>Paulson et al., Crystals 15, 825 (2025), Fig. 5a/5b. Same magnification, scale bar 0.5 mm.</p>
-          <div class="fields" data-reveal>
-            <div><span>01</span><b>Pharma</b><p>Drug and antibody crystals, formulations.</p></div>
-            <div><span>02</span><b>Photonics</b><p>ZBLAN fibers, optical gratings, laser media.</p></div>
-            <div><span>03</span><b>Semiconductors</b><p>Purer crystals and thin films.</p></div>
-            <div><span>04</span><b>Biotech</b><p>3D organoids, tissue scaffolds, cultures.</p></div>
+          <div class="cards cards-4" data-reveal>
+            <article class="card"><p class="cap">01 · Pharma</p><p class="sub">Crystals &amp; formulations</p><p>Drug and antibody crystals that grow larger and more uniform.</p><footer><span>Use case</span><span>Drug crystals</span></footer></article>
+            <article class="card"><p class="cap">02 · Photonics</p><p class="sub">Fibers &amp; optics</p><p>ZBLAN fibers, optical gratings and laser media without convection defects.</p><footer><span>Use case</span><span>Optical fiber</span></footer></article>
+            <article class="card"><p class="cap">03 · Semiconductors</p><p class="sub">Materials</p><p>Purer crystals and thin films, grown without a container wall.</p><footer><span>Use case</span><span>Detectors</span></footer></article>
+            <article class="card"><p class="cap">04 · Biotech</p><p class="sub">Tissues &amp; cultures</p><p>3D organoids and tissue scaffolds held in true suspension.</p><footer><span>Use case</span><span>Organoids</span></footer></article>
           </div>
         </div>
       </section>
@@ -164,7 +159,7 @@
       <!-- 07 / APPLICATIONS -->
       <section class="s s-dark apps" id="applications" data-hud="07" data-label="Applications">
         <div class="wrap">
-          <p class="kicker">07 / Applications</p>
+          <p class="kicker">Solution <span>/ Use cases</span></p>
           <h2 class="title" data-split>One platform. Every field that gravity holds back.</h2>
         </div>
         <div class="marquee" aria-label="Applications">
@@ -175,42 +170,42 @@
       </section>
 
       <!-- 08 / WHY NOW -->
-      <section class="s s-paper now" data-hud="08" data-label="Why now">
+      <section class="s s-dark now" data-hud="08" data-label="Why now">
         <div class="wrap now-grid">
           <div>
-            <p class="kicker">08 / Why now</p>
+            <p class="kicker">Why now <span>/ Launch cost</span></p>
             <h2 class="title" data-split>Access to space became 54× cheaper.</h2>
             <p class="lede" data-reveal>Launch cost to low Earth orbit has collapsed in twenty years. Decades of experiments proved microgravity works. Manufacturing in orbit has not started.</p>
-            <div class="now-facts" data-reveal><div><b>4,000+</b><span>experiments run on the ISS since 2000</span></div><div><b>2030</b><span>the ISS deorbits</span></div></div>
+            <div class="cards cards-2" data-reveal><article class="card"><p class="cap">Experiments to date</p><b class="num">4,000+</b><p>run on the ISS since 2000. Proof that microgravity works.</p></article><article class="card"><p class="cap">No successor</p><b class="num">2030</b><p>The ISS deorbits. No commercial lab is flying yet.</p></article></div>
           </div>
           <div class="bars" data-reveal>
-            <p class="bars-head">Launch cost to LEO · $ / kg</p>
-            <div class="bar" style="--v:1"><span>Space Shuttle</span><i></i><b>$54,500</b></div>
-            <div class="bar" style="--v:.128"><span>Falcon 9</span><i></i><b>$7,000</b></div>
-            <div class="bar bar-o" style="--v:.018"><span>Starship</span><i></i><b>$1,000</b></div>
+            <p class="cap">Launch cost to LEO · $ / kg</p>
+            <div class="bar"><span class="cap">Space Shuttle</span><div class="pix pix-bar" data-n="55" data-on="55" data-cols="55"></div><b>$54,500</b></div>
+            <div class="bar"><span class="cap">Falcon 9</span><div class="pix pix-bar" data-n="55" data-on="7" data-cols="55"></div><b>$7,000</b></div>
+            <div class="bar bar-o"><span class="cap">Starship</span><div class="pix pix-bar" data-n="55" data-on="1" data-cols="55"></div><b>$1,000</b></div>
           </div>
         </div>
       </section>
 
       <!-- 09 / TEAM -->
-      <section class="s s-paper team" id="team" data-hud="09" data-label="Team">
+      <section class="s s-dark team" id="team" data-hud="09" data-label="Team">
         <div class="wrap">
-          <p class="kicker">09 / Team</p>
+          <p class="kicker">Team <span>/ Founders &amp; advisors</span></p>
           <h2 class="title" data-split>Builders who've shipped hypersonics, heavy-lift drones, robotics and AI.</h2>
-          <div class="people" data-reveal>
-            <article><span>CEO &amp; Co-founder</span><h3>Gabriel Leal</h3><p>Founded Psyche Aerospace: four autonomous aircraft and two AI rovers in under two years, including the world's largest agricultural drone.</p></article>
-            <article><span>CTO &amp; Co-founder</span><h3>Artur Ulsenheimer</h3><p>Materials at extremes at Ohio State's MATX Lab. Best Prototype, NASA Human Lander Challenge 2025. Embraer composites.</p></article>
-            <article><span>Advisor</span><h3>Dr. Gordon Roesler</h3><p>Former DARPA program manager (RSGS, SUMO, FREND). President of Robots in Space. PhD Physics, MIT.</p></article>
-            <article><span>Advisor</span><h3>Dr. Larry DeLucas</h3><p>Former NASA astronaut, STS-50 payload specialist. Led ISS protein crystallization studies.</p></article>
-            <article><span>Advisor</span><h3>Dr. Iain Boyd</h3><p>Co-developed MONACO for hypersonic flow; modeled heating for NASA's Stardust reentry.</p></article>
+          <div class="cards cards-5 people" data-reveal>
+            <article class="card"><p class="cap">CEO &amp; Co-founder</p><h3>Gabriel Leal</h3><p>Founded Psyche Aerospace: four autonomous aircraft and two AI rovers in under two years, including the world's largest agricultural drone.</p></article>
+            <article class="card"><p class="cap">CTO &amp; Co-founder</p><h3>Artur Ulsenheimer</h3><p>Materials at extremes at Ohio State's MATX Lab. Best Prototype, NASA Human Lander Challenge 2025. Embraer composites.</p></article>
+            <article class="card"><p class="cap">Advisor</p><h3>Dr. Gordon Roesler</h3><p>Former DARPA program manager (RSGS, SUMO, FREND). President of Robots in Space. PhD Physics, MIT.</p></article>
+            <article class="card"><p class="cap">Advisor</p><h3>Dr. Larry DeLucas</h3><p>Former NASA astronaut, STS-50 payload specialist. Led ISS protein crystallization studies.</p></article>
+            <article class="card"><p class="cap">Advisor</p><h3>Dr. Iain Boyd</h3><p>Co-developed MONACO for hypersonic flow; modeled heating for NASA's Stardust reentry.</p></article>
           </div>
         </div>
       </section>
 
       <!-- 10 / FAQ -->
-      <section class="s s-paper faq" data-hud="10" data-label="FAQ">
+      <section class="s s-dark faq" data-hud="10" data-label="FAQ">
         <div class="wrap faq-grid">
-          <div><p class="kicker">10 / Questions</p><h2 class="title">Questions, answered.</h2></div>
+          <div><p class="kicker">FAQ <span>/ Questions</span></p><h2 class="title">Questions, answered.</h2></div>
           <div class="qa">
             <details><summary><span>01</span>What can I fly on Tessera?</summary><p>R&amp;D and production runs that benefit from microgravity: crystals, materials, fibers, films, cultures and tissues. We scope each campaign with your team.</p></details>
             <details><summary><span>02</span>Do I need an astronaut?</summary><p>No. Tessera is autonomous. Robotics run your protocol and stream data back in real time.</p></details>
@@ -223,7 +218,7 @@
       <!-- 11 / CONTACT -->
       <section class="s s-dark contact" id="contact" data-hud="11" data-label="Join">
         <div class="wrap">
-          <p class="kicker">11 / Join the mission</p>
+          <p class="kicker">Contact <span>/ Join the mission</span></p>
           <h2 class="display contact-title" data-split>You design the experiment. We fly it.</h2>
           <p class="lede">Plan your campaign with our team.</p>
           <a class="btn btn-solid" data-v2="contact/" href="contact/">Join the mission <span aria-hidden="true">↗</span></a>
