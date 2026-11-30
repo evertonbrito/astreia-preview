@@ -10,13 +10,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" />
-    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-DwruhNCU.js"></script>
+    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-C33h24gV.js"></script>
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/lenis-CYo8HTSz.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-CSZvqDAX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/RoomEnvironment-DhPbuxG9.js">
     <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-D0NLVepK.css">
-    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-Ci8d5FTo.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-xLo2tzcT.css">
   </head>
   <body class="ax">
     <!-- Top bar -->
@@ -30,20 +30,23 @@
       <!-- ============ ACT 1: TESSERA (light) ============ -->
       <section class="act act-1" data-act="tessera">
         <img class="hero-earth" src="/astreia-preview/v2img/earth.webp" alt="" aria-hidden="true" />
-        <div class="wordmark" aria-hidden="true"><img src="/astreia-preview/brand/v3_icon_letter_white.svg" alt="" /></div>
-        <div class="ruler" aria-hidden="true"><i></i></div>
+        <div class="limb" aria-hidden="true"></div>
 
         <div class="ch ch-intro" data-ch="intro">
           <div class="intro-copy">
-            <p class="mono">Tessera-1 <span>/ Orbital lab</span></p>
-            <h1>Runs your experiment in orbit. Still working when you are asleep.</h1>
-            <a class="btn-o" href="#station"><i></i>Explore the station <b>→</b></a>
+            <p class="mono">Astreia <span>/ Orbital infrastructure</span></p>
+            <h1>Orbit,<br>for all mankind</h1>
+            <p class="intro-lede">The first autonomous lab station in orbit, with a ride home.</p>
+            <a class="btn-o" href="#station">Explore the station <b>→</b></a>
           </div>
-          <dl class="spec-card">
-            <dt>T1 / Spec sheet</dt>
-            <dd>8,640 hr · 50 kg</dd>
-            <dd>24 flights · No crew</dd>
-          </dl>
+          <div class="backers">
+            <span class="mono">Backed by</span>
+            <img class="ink" src="/astreia-preview/brand/partners/onshape-startup-program.png" alt="Onshape Startup Program" style="--h:30px" />
+            <img src="/astreia-preview/brand/partners/nvidia-inception-program.webp" alt="NVIDIA Inception Program" style="--h:30px" />
+            <img class="ink" src="/astreia-preview/brand/partners/aws-startup-programs.png" alt="AWS Startup Programs" style="--h:12px" />
+            <img src="/astreia-preview/brand/partners/nucleate-logotype.png" alt="Nucleate" style="--h:8px" />
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="partner-white-ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -.9 -1.77 -.33 2.6 0"/></filter></svg>
+          </div>
         </div>
 
         <div class="ch" id="station" data-ch="station">
@@ -107,9 +110,9 @@
           <p class="dial-side dial-side-r mono">48 / yr</p>
           <div class="dial-ring">
             <svg viewBox="0 0 600 600" aria-hidden="true">
+              <circle class="dial-orbit" cx="300" cy="300" r="232"/>
               <g class="dial-ticks"></g>
-              <path class="dial-arc dial-arc-l" d="M120 470 A 230 230 0 0 1 300 70" pathLength="1"/>
-              <path class="dial-arc dial-arc-r" d="M480 470 A 230 230 0 0 0 300 70" pathLength="1"/>
+              <circle class="dial-sat" cx="300" cy="68" r="5"/>
             </svg>
             <div class="dial-center">
               <p class="mono dial-kicker">Solution <span>/ The loop</span></p>
@@ -117,7 +120,7 @@
               <p class="mono dial-unit" data-dial-unit>hr / yr</p>
               <p class="dial-note" data-dial-note>Every hour of the year, autonomous.</p>
             </div>
-            <div class="dial-gear"><span class="mono">Loop</span><b data-dial-gear>N</b></div>
+            <div class="dial-gear"><span class="mono">Reading</span><b data-dial-gear>1</b><span class="mono">/ 3</span></div>
           </div>
           <div class="dial-progress"><i></i></div>
         </div>
@@ -128,17 +131,12 @@
         <div class="sys-head">
           <p class="mono">Solution <span>/ What you get</span></p>
         </div>
-        <div class="viewfinder" data-focus>
-          <img src="/astreia-preview/v2img/tessera-orbit.webp" alt="Tessera in orbit" />
-          <div class="vf-hud mono"><span data-focus-read>Pulling focus · X 0.50 · Y 0.50</span><span>Cam A · Orbit · Live</span></div>
-          <div class="vf-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <p class="vf-hint mono">Move the cursor to pull focus</p>
-        </div>
+        <h2 class="sys-title">One loop. Four things you get.</h2>
         <div class="sys-cards">
-          <article class="sys-card"><img src="/astreia-preview/v2img/thor-sky.webp" alt="" /><p class="mono">01 · Out of focus</p><h3>Ride up</h3><p>Thor carries your samples to orbit in a sealed cassette.</p><b class="mono">50 kg <small>per flight</small></b></article>
-          <article class="sys-card"><img src="/astreia-preview/v2img/tessera-orbit.webp" alt="" /><p class="mono">02 · Out of focus</p><h3>Run 24/7</h3><p>Tessera runs your protocol around the clock, without crew.</p><b class="mono">8,640 hr <small>per year</small></b></article>
-          <article class="sys-card"><img src="/astreia-preview/v2img/tessera-exploded.webp" alt="" /><p class="mono">03 · Out of focus</p><h3>Live data</h3><p>Every reading streams to your lab while the run is still going.</p><b class="mono">Real time <small>via OPERA</small></b></article>
-          <article class="sys-card"><img src="/astreia-preview/v2img/ocean.webp" alt="" /><p class="mono">04 · Out of focus</p><h3>Ride home</h3><p>Thor brings finished product down and is recovered within hours.</p><b class="mono">24 <small>round trips / yr</small></b></article>
+          <article class="sys-card"><img src="/astreia-preview/v2img/thor-sky.webp" alt="" /><p class="mono">01 <span>/ Thor · Up</span></p><h3>Ride up</h3><p>Thor carries your samples to orbit in a sealed cassette.</p><b class="mono">50 kg <small>per flight</small></b></article>
+          <article class="sys-card"><img src="/astreia-preview/v2img/tessera-orbit.webp" alt="" /><p class="mono">02 <span>/ Tessera · In orbit</span></p><h3>Run 24/7</h3><p>Tessera runs your protocol around the clock, without crew.</p><b class="mono">8,640 hr <small>per year</small></b></article>
+          <article class="sys-card"><img src="/astreia-preview/v2img/tessera-exploded.webp" alt="" /><p class="mono">03 <span>/ OPERA · Live</span></p><h3>Live data</h3><p>Every reading streams to your lab while the run is still going.</p><b class="mono">Real time <small>via OPERA</small></b></article>
+          <article class="sys-card"><img src="/astreia-preview/v2img/ocean.webp" alt="" /><p class="mono">04 <span>/ Thor · Down</span></p><h3>Ride home</h3><p>Thor brings finished product down and is recovered within hours.</p><b class="mono">24 <small>round trips / yr</small></b></article>
         </div>
       </section>
 
@@ -150,7 +148,8 @@
         </div>
         <p class="map-side">One round trip, from the launch pad to your bench. Hover the pins to see what happens at each phase.</p>
         <svg class="map-svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-          <g class="contours"></g>
+          <g class="rings"><ellipse cx="720" cy="410" rx="640" ry="250"/><ellipse cx="720" cy="410" rx="520" ry="200"/><ellipse cx="720" cy="410" rx="400" ry="150"/></g>
+          <path class="earth-fill" d="M-20 760 L-20 700 Q 720 520 1460 700 L1460 760 Z"/>
           <path class="earth-limb" d="M-20 700 Q 720 520 1460 700"/>
           <path class="orbit-path" d="M190 600 C 300 280, 760 160, 1080 250 C 1320 320, 1250 520, 980 560 C 760 590, 520 560, 420 470" pathLength="1"/>
           <path class="orbit-trace" d="M190 600 C 300 280, 760 160, 1080 250 C 1320 320, 1250 520, 980 560 C 760 590, 520 560, 420 470" pathLength="1"/>
@@ -162,7 +161,7 @@
           <li style="--x:68%;--y:74%"><b>04</b><div><span class="mono">04 / Return</span><h3>Reentry</h3><p>Thor undocks and reenters with the finished product sealed inside.</p></div></li>
           <li style="--x:29%;--y:62%"><b>05</b><div><span class="mono">05 / Recover</span><h3>Back to your lab</h3><p>Recovered at sea within hours. 50 kg back to your bench.</p></div></li>
         </ol>
-        <div class="map-foot mono"><span>LEO · ~500 km</span><span>Hover the pins on the orbit</span><span>Round trip</span></div>
+        <div class="map-foot mono"><span>LEO · ~500 km</span><span>Hover a phase</span><span>Round trip</span></div>
       </section>
 
       <!-- ============ NUMBERS OVER PHOTO (dark) ============ -->
@@ -237,8 +236,9 @@
 
       <!-- ============ SEASON ODOMETERS ============ -->
       <section class="season" data-dark>
-        <div class="season-row"><p class="mono">Lab hours<br/><b>Per Tessera</b></p><div class="season-num" data-season="8640">0</div><p class="mono">01 / 02</p></div>
-        <div class="season-row"><p class="mono">Loops<br/><b>Per year</b></p><div class="season-num" data-season="48">0</div><p class="mono">02 / 02</p></div>
+        <article class="stat"><p class="mono">Lab hours <span>/ per Tessera, per year</span></p><div class="season-num" data-season="8640">0</div><div class="pix-row" data-pix="52"></div><p class="stat-note">Every hour of the year. The ISS gives you about one day.</p></article>
+        <article class="stat"><p class="mono">Loops <span>/ per year</span></p><div class="season-num" data-season="48">0</div><div class="pix-row" data-pix="48"></div><p class="stat-note">Change a variable and fly again. Iterate in orbit.</p></article>
+        <article class="stat"><p class="mono">Downmass <span>/ per flight</span></p><div class="season-num" data-season="50">0</div><div class="pix-row" data-pix="50"></div><p class="stat-note">Finished product back to your bench, every flight.</p></article>
       </section>
 
       <!-- ============ CLOSING ============ -->
@@ -260,7 +260,7 @@
         <div><p class="mono">Contact</p><a class="mono" href="mailto:contact@astreia.space">contact@astreia.space</a><a data-v2="contact/" href="contact/">Join the mission</a></div>
         <div><p class="mono">Backed by</p><span>Onshape · NVIDIA Inception</span><span>AWS Startups · Nucleate</span></div>
       </div>
-      <div class="foot-word" aria-hidden="true"><img src="/astreia-preview/brand/v3_icon_letter_white.svg" alt="" /></div>
+      <div class="foot-word"><img src="/astreia-preview/brand/v3_icon_letter_white.svg" alt="Astreia" /><p>Orbit, for all mankind<span>.</span></p></div>
       <div class="foot-base mono"><span>© 2026 Astreia</span><span><a data-v2="privacy-policy/" href="privacy-policy/">Privacy</a> · <a data-v2="terms-of-service/" href="terms-of-service/">Terms</a></span><span>Orbit, for all mankind</span></div>
     </footer>
   </body>
