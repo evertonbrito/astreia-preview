@@ -14,6 +14,7 @@
     <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-D92vUe1E.css">
     <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-BRHw5KXV.css">
     <link rel="stylesheet" href="./layout.css">
+    <link rel="stylesheet" href="system.css">
   </head>
   <body class="v2">
     <header class="nav" data-theme="dark"></header>
@@ -81,7 +82,7 @@
       </section>
 
       <!-- 03 / TESSERA ANATOMY -->
-      <section class="s s-dark anatomy" id="tessera" data-hud="03" data-label="Tessera" data-pin style="--len:500vh">
+      <section class="s s-dark anatomy" id="tessera" data-hud="03" data-label="Tessera" data-pin style="--len:420vh">
         <div class="pin">
           <div class="anat-head">
             <p class="kicker">03 / Anatomy</p>
@@ -102,7 +103,7 @@
       </section>
 
       <!-- 04 / MISSION -->
-      <section class="s s-paper mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:700vh">
+      <section class="s s-paper mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:600vh">
         <div class="pin">
           <div class="mis-head">
             <p class="kicker">04 / The mission</p>
@@ -137,7 +138,7 @@
       </section>
 
       <!-- 06 / MICROGRAVITY -->
-      <section class="s s-paper proof" data-hud="06" data-label="Microgravity">
+      <section class="s s-paper proof" data-hud="06" data-label="Microgravity" id="microgravity">
         <div class="wrap">
           <p class="kicker">06 / Why orbit</p>
           <h2 class="title" data-split>Gravity is a hidden constraint in manufacturing.</h2>
@@ -158,14 +159,30 @@
 
       <!-- 07 / APPLICATIONS -->
       <section class="s s-dark apps" id="applications" data-hud="07" data-label="Applications">
-        <div class="wrap">
-          <p class="kicker">07 / Applications</p>
-          <h2 class="title" data-split>One platform. Every field that gravity holds back.</h2>
-        </div>
-        <div class="marquee" aria-label="Applications">
-          <div class="mq-row" style="--d:60s"></div>
-          <div class="mq-row mq-rev" style="--d:70s"></div>
-          <div class="mq-row" style="--d:55s"></div>
+        <div class="wrap apps-layout">
+          <header class="apps-heading">
+            <p class="kicker">07 / Applications</p>
+            <h2 class="title">What changes when you work in orbit?</h2>
+            <a class="text-action" href="#microgravity">See the crystal comparison <span aria-hidden="true">↑</span></a>
+          </header>
+          <div class="apps-list">
+            <details name="applications" open>
+              <summary><span class="app-index">01</span><span>Photonics</span></summary>
+              <div class="app-copy"><p>Explore optical materials and processes in microgravity.</p><ul><li>ZBLAN fibers</li><li>Optical gratings</li><li>Laser media</li></ul></div>
+            </details>
+            <details name="applications">
+              <summary><span class="app-index">02</span><span>Semiconductors</span></summary>
+              <div class="app-copy"><p>Study how crystals and thin films form in a different growth environment.</p><ul><li>Crystals</li><li>Thin films</li></ul></div>
+            </details>
+            <details name="applications">
+              <summary><span class="app-index">03</span><span>Pharma</span></summary>
+              <div class="app-copy"><p>Compare how drug and antibody crystals form on Earth and in orbit.</p><ul><li>Drug crystals</li><li>Antibody crystals</li><li>Formulations</li></ul></div>
+            </details>
+            <details name="applications">
+              <summary><span class="app-index">04</span><span>Biotech</span></summary>
+              <div class="app-copy"><p>Study how cells organize in suspension and develop into 3D structures.</p><ul><li>Organoids</li><li>Tissue scaffolds</li><li>Cultures</li></ul></div>
+            </details>
+          </div>
         </div>
       </section>
 
