@@ -7,25 +7,22 @@
     <title>Astreia — Orbital infrastructure for R&amp;D and manufacturing</title>
     <meta name="description" content="Tessera runs your experiment in orbit around the clock. Thor flies it up and brings it home. Orbital infrastructure for R&D and manufacturing in microgravity." />
     <link rel="icon" href="/astreia-preview/brand/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-CBg-EcQr.js"></script>
+    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-Dar7VgkA.js"></script>
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/lenis-CYo8HTSz.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-B7kO04Lw.js">
-    <link rel="modulepreload" crossorigin href="/astreia-preview/assets/RoomEnvironment-r7Y5K2Fw.js">
     <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-D92vUe1E.css">
-    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-i8JpGdog.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-XWoPaKmR.css">
   </head>
   <body class="v2">
     <header class="nav" data-theme="dark"></header>
-    <canvas class="stage" aria-hidden="true"></canvas>
-    <div class="part-tag" aria-hidden="true"><i></i><span></span></div>
 
 
     <main id="top">
       <!-- 00 / HERO -->
       <section class="s s-dark hero" data-hud="00" data-label="Orbit" data-pin>
         <div class="pin">
-          <img class="hero-bg" src="/astreia-preview/v2img/earth.webp" alt="" />
+          <img class="hero-bg" src="/astreia-preview/v2img/tessera-orbit.webp" alt="Tessera in orbit above Earth" />
           <div class="hero-copy">
             <h1 class="display hero-title">Orbit,<br>for all mankind</h1>
             <p class="lede">The first autonomous lab station in orbit,<br>with a ride home.</p>
@@ -43,7 +40,7 @@
       </section>
 
       <!-- 01 / PROBLEM -->
-      <section class="s s-dark problem" data-hud="01" data-label="The problem">
+      <section class="s s-paper problem" data-hud="01" data-label="The problem">
         <div class="wrap">
           <p class="kicker">01 / The problem</p>
           <h2 class="statement" data-split>Microgravity changes how things form. Getting there still takes months.</h2>
@@ -68,6 +65,7 @@
             <p class="kicker">02 / The Loop</p>
             <h2 class="title">One station. One vehicle. A loop that never stops.</h2>
           </div>
+          <img class="loop-tessera" src="/astreia-preview/v2img/tessera-orbit.webp" alt="" />
           <ol class="loop-steps">
             <li data-step="0"><span>Thor · Up</span><b>Your samples fly to orbit.</b></li>
             <li data-step="1"><span>Tessera · In orbit</span><b>Runs your experiment 24/7. No crew.</b></li>
@@ -88,7 +86,9 @@
             <p class="kicker">03 / Anatomy</p>
             <h2 class="title">The only station with AI-powered robotic manufacturing and a universal dock.</h2>
           </div>
-          
+          <div class="anat-stage">
+            <img class="anat-img" src="/astreia-preview/v2img/tessera-exploded.webp" alt="Exploded view of Tessera: solar panels, crystallization cell, bioreactor, robotic system and docking system" />
+          </div>
           <ol class="anat-list">
             <li><span>03.1</span><b>Solar panels</b><p>Power for continuous operation, every hour of the year.</p></li>
             <li><span>03.2</span><b>Robotic system</b><p>AI-driven robotics run, adjust and repeat your protocol without crew.</p></li>
@@ -101,21 +101,21 @@
       </section>
 
       <!-- 04 / MISSION -->
-      <section class="s s-dark mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:700vh">
+      <section class="s s-paper mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:700vh">
         <div class="pin">
           <div class="mis-head">
             <p class="kicker">04 / The mission</p>
             <h2 class="title">From the factory floor to orbit, and back to your lab.</h2>
           </div>
           <div class="mis-rail">
-            <article class="phase"><p class="ph-n">Phase 01</p><h3>Build</h3><p>Thor comes off the assembly line, one vehicle for every round trip.</p></article>
-            <article class="phase"><p class="ph-n">Phase 02</p><h3>Load</h3><p>Your sealed cassettes are integrated into Thor's payload bay.</p></article>
-            <article class="phase"><p class="ph-n">Phase 03</p><h3>Launch</h3><p>Thor rides to orbit in the payload bay of a Starship.</p></article>
-            <article class="phase"><p class="ph-n">Phase 04</p><h3>Align</h3><p>The bay opens, Thor deploys and phases its orbit to meet Tessera.</p></article>
-            <article class="phase"><p class="ph-n">Phase 05</p><h3>Dock</h3><p>A slow approach to the universal dock. Capture, latch, seal.</p></article>
-            <article class="phase"><p class="ph-n">Phase 06</p><h3>Transfer</h3><p>New samples go in. Finished product comes out.</p></article>
-            <article class="phase"><p class="ph-n">Phase 07</p><h3>Undock</h3><p>Thor releases, backs away and turns toward Earth with the product sealed inside.</p></article>
-            <article class="phase"><p class="ph-n">Phase 08</p><h3>Reentry</h3><p>Through the atmosphere and home. 50 kg back to your lab.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/hangar.webp" alt="" /></figure><p class="ph-n">Phase 01</p><h3>Build</h3><p>Thor is assembled and qualified on the line, one vehicle every round trip.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/tessera-exploded.webp" alt="" /></figure><p class="ph-n">Phase 02</p><h3>Load</h3><p>Your sealed cassettes are integrated into Thor's payload bay.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/cape.webp" alt="" /></figure><p class="ph-n">Phase 03</p><h3>Launch</h3><p>Thor rides to orbit in the payload bay of a Starship.</p></article>
+            <article class="phase"><figure class="ph-fig ph-orbit"><svg viewBox="0 0 400 260" aria-hidden="true"><circle cx="200" cy="300" r="190"/><ellipse class="o1" cx="200" cy="300" rx="250" ry="230"/><ellipse class="o2" cx="200" cy="300" rx="262" ry="248"/></svg></figure><p class="ph-n">Phase 04</p><h3>Align</h3><p>The bay opens, Thor deploys and phases its orbit to meet Tessera.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/tessera-orbit.webp" alt="" /></figure><p class="ph-n">Phase 05</p><h3>Dock</h3><p>A slow approach to the universal dock. Capture, latch, seal.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/thor-sky.webp" alt="" /></figure><p class="ph-n">Phase 06</p><h3>Transfer</h3><p>New samples go in. Finished product comes out.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/thor-reentry.webp" alt="" /></figure><p class="ph-n">Phase 07</p><h3>Undock</h3><p>Thor releases, backs away and turns toward Earth with the product sealed inside.</p></article>
+            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/splash.webp" alt="" /></figure><p class="ph-n">Phase 08</p><h3>Reentry</h3><p>Through the atmosphere and home. 50 kg back to your lab.</p></article>
           </div>
           <div class="mis-bar"><i></i></div>
         </div>
@@ -124,6 +124,7 @@
       <!-- 05 / THOR -->
       <section class="s s-dark thor" id="thor" data-hud="05" data-label="Thor" data-pin style="--len:260vh">
         <div class="pin">
+          <img class="thor-bg" src="/astreia-preview/v2img/thor-sky.webp" alt="Thor XR-1 during reentry" />
           <div class="thor-copy">
             <p class="kicker">05 / Thor XR-1</p>
             <h2 class="title">The ride home.</h2>
