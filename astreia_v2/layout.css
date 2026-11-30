@@ -51,6 +51,8 @@ body.v2 .hero-title {
 body.v2 .hero-copy .lede { max-width: 38ch; margin-top: 24px; }
 body.v2 .hero-copy .btn, body.v2 .contact .btn { margin-top: 24px; }
 body.v2 .backers { gap: 16px 32px; bottom: 32px; padding-top: 16px; }
+body.v2 .backers span { font-size: 11px; }
+body.v2 .backers img { height: calc(var(--h) * 1.22); }
 
 body.v2 .loop-head { top: var(--pin-top); }
 body.v2 .loop-stats, body.v2 .loop-steps { column-gap: 24px; }
@@ -97,7 +99,7 @@ body.v2 .contact-title { max-width: 16ch; }
   body.v2 .mm-btn { padding-inline: 8px; }
   body.v2 .hero-copy { bottom: clamp(152px, 25svh, 216px); }
   body.v2 .backers { gap: 12px 16px; bottom: 24px; }
-  body.v2 .backers img { height: min(var(--h), 24px); max-width: 84px; object-fit: contain; }
+  body.v2 .backers img { height: min(calc(var(--h) * 1.22), 28px); max-width: 88px; object-fit: contain; }
   body.v2 .loop-steps li[data-step] { padding-top: 8px; }
   body.v2 .loop-stats { gap: 16px; }
   }
@@ -109,7 +111,7 @@ body.v2 .contact-title { max-width: 16ch; }
   body.v2 .nav-cta { display: none; }
   body.v2 .hero-title { font-size: clamp(34px, 9.6vw, 52px); }
   body.v2 .backers > span { flex-basis: 100%; }
-  body.v2 .backers img { max-width: 70px; }
+  body.v2 .backers img { max-width: min(76px, 19vw); }
   body.v2 .hero-copy .lede br { display: none; }
   body.v2 .vs-col { padding-right: 0; }
   body.v2 .versus { row-gap: 24px; }
@@ -355,4 +357,96 @@ body.v2 .pin > .mis-bar { grid-area: progress; height: 2px; background: var(--li
 @media (max-height: 620px) {
   body.v2 :is(.anatomy, .mission) > .pin { gap: 8px 24px; padding-top: 80px; padding-bottom: 16px; }
   body.v2 .anat-head .title, body.v2 .mis-head .title { font-size: clamp(18px, 3.7vh, 24px); }
+}
+
+/* The phase picker lives inside the mission grid, below the active frame. */
+body.v2 .mission > .pin {
+  grid-template:
+    "heading" auto
+    "image" minmax(0, 1fr)
+    "phases" auto
+    "picker" auto
+    "progress" 2px
+    / minmax(0, 1fr);
+}
+body.v2 .pin > .mission-jump {
+  grid-area: picker;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+  min-width: 0;
+}
+body.v2 .pin > .mission-jump[hidden] { display: none; }
+body.v2 .mission-jump button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  min-width: 0;
+  padding: 4px;
+  border: 1px solid #080a0930;
+  border-radius: var(--ui-radius);
+  background: transparent;
+  color: var(--ink);
+  font: 400 13px/1 Sohne, sans-serif;
+  cursor: pointer;
+  transition: background var(--ui-duration) var(--ui-ease), border-color var(--ui-duration) var(--ui-ease);
+}
+body.v2 .mission-jump button:hover { background: #080a090a; border-color: #080a0960; }
+body.v2 .mission-jump button[aria-current="step"] {
+  background: var(--ui-ink);
+  border-color: var(--ui-ink);
+  color: var(--ui-paper);
+}
+body.v2 .mission-jump-number { font-variant-numeric: tabular-nums; }
+body.v2 .mission-jump-label { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+
+@media (max-width: 780px) {
+  body.v2 .mission-jump-label { display: none; }
+  body.v2 .pin > .mission-jump { gap: 4px; }
+}
+@media (max-height: 620px) {
+  body.v2 .mission-jump button { min-height: 32px; }
+  body.v2 .pin > .mis-rail { min-height: 80px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.v2 .mission-jump button { transition: none; }
+}
+
+body.v2 .use-case-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+body.v2 .use-case-pills button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #ffffff40;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ui-paper);
+  font: 400 15px/1.25 Sohne, sans-serif;
+  cursor: pointer;
+  transition: background var(--ui-duration) var(--ui-ease), color var(--ui-duration) var(--ui-ease);
+}
+body.v2 .use-case-pills button:hover { background: #ffffff16; }
+body.v2 .use-case-pills button[aria-pressed="true"] {
+  border-color: var(--ui-paper);
+  background: var(--ui-paper);
+  color: var(--ui-ink);
+}
+body.v2 .use-case-pills ~ .app-copy {
+  min-height: 160px;
+  padding: 24px 0 0;
+  border-top: 1px solid var(--line-d);
+}
+body.v2 .use-case-pills ~ .app-copy h3 {
+  margin: 0 0 8px;
+  color: var(--ui-paper);
+  font: 400 clamp(24px, 3vw, 40px)/1.12 Sohne, sans-serif;
+}
+@media (prefers-reduced-motion: reduce) {
+  body.v2 .use-case-pills button { transition: none; }
 }
