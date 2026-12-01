@@ -7,12 +7,12 @@
     <title>Astreia — Orbital infrastructure for R&amp;D and manufacturing</title>
     <meta name="description" content="Tessera runs your experiment in orbit around the clock. Thor flies it up and brings it home. Orbital infrastructure for R&D and manufacturing in microgravity." />
     <link rel="icon" href="/astreia-preview/brand/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-DQBLT7qT.js"></script>
+    <script type="module" crossorigin src="/astreia-preview/assets/astreia_v2-bNFWIbvp.js"></script>
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/modulepreload-polyfill-B5Qt9EMX.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/lenis-CYo8HTSz.js">
     <link rel="modulepreload" crossorigin href="/astreia-preview/assets/chrome-CjmZbvDV.js">
     <link rel="stylesheet" crossorigin href="/astreia-preview/assets/chrome-DTXI-hVD.css">
-    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-BxXOM0jD.css">
+    <link rel="stylesheet" crossorigin href="/astreia-preview/assets/astreia_v2-C8QyTD5j.css">
   </head>
   <body class="v2">
     <header class="nav" data-theme="dark"></header>
@@ -31,19 +31,19 @@
             <video data-seg="return" src="/astreia-preview/v2img/story-return.mp4" muted playsinline preload="auto"></video>
           </div>
           <ol class="hero-caps" aria-hidden="true">
-            <li><b>01</b> Tessera in orbit</li>
-            <li><b>02</b> Thor on the assembly line</li>
-            <li><b>03</b> Payload loading</li>
-            <li><b>04</b> Launch on Starship</li>
-            <li><b>05</b> Deploy and dock</li>
-            <li><b>06</b> Inside Tessera</li>
-            <li><b>07</b> Undock and reentry</li>
-            <li><b>08</b> Splashdown</li>
+            <li><b>01</b><span>Tessera in orbit</span><em>An autonomous lab station, running your experiment every hour of the year.</em></li>
+            <li><b>02</b><span>Thor on the assembly line</span><em>A reusable return vehicle, built and qualified on the line.</em></li>
+            <li><b>03</b><span>Payload loading</span><em>Your sealed cassettes are integrated into Thor’s payload bay.</em></li>
+            <li><b>04</b><span>Launch on Starship</span><em>Thor rides to orbit in the payload bay of a Starship.</em></li>
+            <li><b>05</b><span>Deploy and dock</span><em>The bay opens, Thor phases its orbit and docks to Tessera’s universal port.</em></li>
+            <li><b>06</b><span>Inside Tessera</span><em>AI-driven robotics, crystallization cell and bioreactor run your protocol without crew.</em></li>
+            <li><b>07</b><span>Undock and reentry</span><em>Thor releases with the product sealed inside and turns toward Earth.</em></li>
+            <li><b>08</b><span>Splashdown</span><em>Ocean recovery within hours. 50 kg back to your lab.</em></li>
           </ol>
           <div class="hero-copy">
             <h1 class="display hero-title">Orbit,<br>for all mankind</h1>
             <p class="lede">The first autonomous lab station in orbit,<br>with a ride home.</p>
-            <a class="btn btn-solid" href="#loop">Explore the loop <span aria-hidden="true">↓</span></a>
+            <p class="scroll-cue">Scroll to fly the loop <span aria-hidden="true">↓</span></p>
           </div>
           <div class="backers">
             <span>Backed by</span>
@@ -57,7 +57,7 @@
       </section>
 
       <!-- 01 / PROBLEM -->
-      <section class="s s-paper problem" data-hud="01" data-label="The problem">
+      <section class="s s-paper problem" id="problem" data-hud="01" data-label="The problem">
         <div class="wrap">
           <p class="kicker">01 / The problem</p>
           <h2 class="statement" data-split>Microgravity changes how things form. Getting there still takes months.</h2>
@@ -75,108 +75,32 @@
         </div>
       </section>
 
-      <!-- 02 / THE LOOP -->
-      <section class="s s-dark loop" id="loop" data-hud="02" data-label="The Loop" data-pin style="--len:300vh">
-        <div class="pin">
-          <div class="loop-head">
-            <p class="kicker">02 / The Loop</p>
-            <h2 class="title">One station. One vehicle. A loop that never stops.</h2>
-          </div>
-          <img class="loop-tessera" src="/astreia-preview/v2img/tessera-orbit.webp" alt="" />
-          <ol class="loop-steps">
-            <li data-step="0"><span>Thor · Up</span><b>Your samples fly to orbit.</b></li>
-            <li data-step="1"><span>Tessera · In orbit</span><b>Runs your experiment 24/7. No crew.</b></li>
-            <li data-step="2"><span>Thor · Down</span><b>50 kg back to your lab.</b></li>
-          </ol>
-          <div class="loop-stats">
-            <div><b data-count="8640">0</b><span>hr / yr of lab time</span></div>
-            <div><b data-count="50">0</b><span>kg per flight</span></div>
-            <div><b data-count="48">0</b><span>loops a year per Tessera</span></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 03 / TESSERA ANATOMY -->
-      <section class="s s-dark anatomy" id="tessera" data-hud="03" data-label="Tessera" data-pin style="--len:500vh">
-        <div class="pin">
-          <div class="anat-head">
-            <p class="kicker">03 / Anatomy</p>
-            <h2 class="title">The only station with AI-powered robotic manufacturing and a universal dock.</h2>
-          </div>
-          <div class="anat-stage">
-            <img class="anat-img" src="/astreia-preview/v2img/tessera-exploded.webp" alt="Exploded view of Tessera: solar panels, crystallization cell, bioreactor, robotic system and docking system" />
-          </div>
-          <ol class="anat-list">
-            <li><span>03.1</span><b>Solar panels</b><p>Power for continuous operation, every hour of the year.</p></li>
-            <li><span>03.2</span><b>Robotic system</b><p>AI-driven robotics run, adjust and repeat your protocol without crew.</p></li>
-            <li><span>03.3</span><b>Crystallization cell</b><p>Controlled growth for crystals, materials and formulations.</p></li>
-            <li><span>03.4</span><b>Bioreactor</b><p>Cultures and tissues held in true suspension.</p></li>
-            <li><span>03.5</span><b>Docking system</b><p>A universal dock: Thor arrives, hands over, departs.</p></li>
-          </ol>
-          <div class="anat-count"><b>01</b>/05</div>
-        </div>
-      </section>
-
-      <!-- 04 / MISSION -->
-      <section class="s s-paper mission" id="mission" data-hud="04" data-label="Mission" data-pin style="--len:700vh">
-        <div class="pin">
-          <div class="mis-head">
-            <p class="kicker">04 / The mission</p>
-            <h2 class="title">From the factory floor to orbit, and back to your lab.</h2>
-          </div>
-          <div class="mis-stage" aria-hidden="true"><img class="ms-img" alt="" /><video class="ms-vid" muted playsinline preload="auto" src="/astreia-preview/v2img/proof-loading.mp4"></video><span class="ms-tag"></span></div>
-          <div class="mis-rail">
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/hangar.webp" alt="" /></figure><p class="ph-n">Phase 01</p><h3>Build</h3><p>Thor is assembled and qualified on the line, one vehicle every round trip.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/tessera-exploded.webp" alt="" /></figure><p class="ph-n">Phase 02</p><h3>Load</h3><p>Your sealed cassettes are integrated into Thor's payload bay.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/cape.webp" alt="" /></figure><p class="ph-n">Phase 03</p><h3>Launch</h3><p>Thor rides to orbit in the payload bay of a Starship.</p></article>
-            <article class="phase"><figure class="ph-fig ph-orbit"><svg viewBox="0 0 400 260" aria-hidden="true"><circle cx="200" cy="300" r="190"/><ellipse class="o1" cx="200" cy="300" rx="250" ry="230"/><ellipse class="o2" cx="200" cy="300" rx="262" ry="248"/></svg></figure><p class="ph-n">Phase 04</p><h3>Align</h3><p>The bay opens, Thor deploys and phases its orbit to meet Tessera.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/tessera-orbit.webp" alt="" /></figure><p class="ph-n">Phase 05</p><h3>Dock</h3><p>A slow approach to the universal dock. Capture, latch, seal.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/thor-sky.webp" alt="" /></figure><p class="ph-n">Phase 06</p><h3>Transfer</h3><p>New samples go in. Finished product comes out.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/thor-reentry.webp" alt="" /></figure><p class="ph-n">Phase 07</p><h3>Undock</h3><p>Thor releases, backs away and turns toward Earth with the product sealed inside.</p></article>
-            <article class="phase"><figure class="ph-fig"><img src="/astreia-preview/v2img/splash.webp" alt="" /></figure><p class="ph-n">Phase 08</p><h3>Reentry</h3><p>Through the atmosphere and home. 50 kg back to your lab.</p></article>
-          </div>
-          <div class="mis-bar"><i></i></div>
-        </div>
-      </section>
-
-      <!-- 05 / THOR -->
-      <section class="s s-dark thor" id="thor" data-hud="05" data-label="Thor" data-pin style="--len:260vh">
-        <div class="pin">
-          <img class="thor-bg" src="/astreia-preview/v2img/thor-sky.webp" alt="Thor XR-1 during reentry" />
-          <div class="thor-copy">
-            <p class="kicker">05 / Thor XR-1</p>
-            <h2 class="title">The ride home.</h2>
-            <p class="lede">A reusable return vehicle that carries samples up and brings product down, on a schedule you can plan around.</p>
-          </div>
-          <dl class="spec thor-spec"><dt>Thor XR-1 / Spec sheet</dt><dd>50 kg up · 50 kg down</dd><dd>24 round trips / yr</dd><dd>Ocean recovery within hours</dd></dl>
-        </div>
-      </section>
-
       <!-- 06 / MICROGRAVITY -->
-      <section class="s s-paper proof" data-hud="06" data-label="Microgravity">
+      <section class="s s-paper proof" data-hud="02" data-label="Microgravity">
         <div class="wrap">
-          <p class="kicker">06 / Why orbit</p>
+          <div class="proof-head"><div><p class="kicker">02 / Why orbit</p>
           <h2 class="title" data-split>Gravity is a hidden constraint in manufacturing.</h2>
-          <p class="lede" data-reveal>Remove it, and things form differently: no sedimentation, no convection, no container walls pressing in.</p>
+          <p class="lede" data-reveal>Remove it, and things form differently: no sedimentation, no convection, no container walls pressing in.</p></div>
           <div class="proof-pair" data-reveal>
             <figure><img src="/astreia-preview/v2img/crystal-earth.webp" alt="Needle-like crystals grown on Earth" /><figcaption><b>Earth · 1 g</b>Small, needle-like crystals</figcaption></figure>
             <figure><img src="/astreia-preview/v2img/crystal-orbit.webp" alt="Larger, thicker crystals grown in microgravity" /><figcaption><b>Orbit · microgravity</b>Larger, thicker crystals</figcaption></figure>
           </div>
+          </div>
           <p class="source" data-reveal>Paulson et al., Crystals 15, 825 (2025), Fig. 5a/5b. Same magnification, scale bar 0.5 mm.</p>
+        </div>
+      </section>
+
+      <!-- 07 / APPLICATIONS -->
+      <section class="s s-dark apps" id="applications" data-hud="03" data-label="Applications">
+        <div class="wrap">
+          <p class="kicker">03 / Applications</p>
+          <h2 class="title" data-split>One platform. Every field that gravity holds back.</h2>
           <div class="fields" data-reveal>
             <div><span>01</span><b>Pharma</b><p>Drug and antibody crystals, formulations.</p></div>
             <div><span>02</span><b>Photonics</b><p>ZBLAN fibers, optical gratings, laser media.</p></div>
             <div><span>03</span><b>Semiconductors</b><p>Purer crystals and thin films.</p></div>
             <div><span>04</span><b>Biotech</b><p>3D organoids, tissue scaffolds, cultures.</p></div>
           </div>
-        </div>
-      </section>
-
-      <!-- 07 / APPLICATIONS -->
-      <section class="s s-dark apps" id="applications" data-hud="07" data-label="Applications">
-        <div class="wrap">
-          <p class="kicker">07 / Applications</p>
-          <h2 class="title" data-split>One platform. Every field that gravity holds back.</h2>
         </div>
         <div class="marquee" aria-label="Applications">
           <div class="mq-row" style="--d:60s"></div>
@@ -186,10 +110,10 @@
       </section>
 
       <!-- 08 / WHY NOW -->
-      <section class="s s-paper now" data-hud="08" data-label="Why now">
+      <section class="s s-paper now" data-hud="04" data-label="Why now">
         <div class="wrap now-grid">
           <div>
-            <p class="kicker">08 / Why now</p>
+            <p class="kicker">04 / Why now</p>
             <h2 class="title" data-split>Access to space became 54× cheaper.</h2>
             <p class="lede" data-reveal>Launch cost to low Earth orbit has collapsed in twenty years. Decades of experiments proved microgravity works. Manufacturing in orbit has not started.</p>
             <div class="now-facts" data-reveal><div><b>4,000+</b><span>experiments run on the ISS since 2000</span></div><div><b>2030</b><span>the ISS deorbits</span></div></div>
@@ -204,13 +128,15 @@
       </section>
 
       <!-- 09 / TEAM -->
-      <section class="s s-paper team" id="team" data-hud="09" data-label="Team">
+      <section class="s s-paper team" id="team" data-hud="05" data-label="Team">
         <div class="wrap">
-          <p class="kicker">09 / Team</p>
+          <p class="kicker">05 / Team</p>
           <h2 class="title" data-split>Builders who've shipped hypersonics, heavy-lift drones, robotics and AI.</h2>
           <div class="people" data-reveal>
+            <p class="people-label">Founders</p>
             <article><span>CEO &amp; Co-founder</span><h3>Gabriel Leal</h3><p>Founded Psyche Aerospace: four autonomous aircraft and two AI rovers in under two years, including the world's largest agricultural drone.</p></article>
             <article><span>CTO &amp; Co-founder</span><h3>Artur Ulsenheimer</h3><p>Materials at extremes at Ohio State's MATX Lab. Best Prototype, NASA Human Lander Challenge 2025. Embraer composites.</p></article>
+            <p class="people-label">Advisors</p>
             <article><span>Advisor</span><h3>Dr. Gordon Roesler</h3><p>Former DARPA program manager (RSGS, SUMO, FREND). President of Robots in Space. PhD Physics, MIT.</p></article>
             <article><span>Advisor</span><h3>Dr. Larry DeLucas</h3><p>Former NASA astronaut, STS-50 payload specialist. Led ISS protein crystallization studies.</p></article>
             <article><span>Advisor</span><h3>Dr. Iain Boyd</h3><p>Co-developed MONACO for hypersonic flow; modeled heating for NASA's Stardust reentry.</p></article>
@@ -219,9 +145,9 @@
       </section>
 
       <!-- 10 / FAQ -->
-      <section class="s s-paper faq" data-hud="10" data-label="FAQ">
+      <section class="s s-paper faq" data-hud="06" data-label="FAQ">
         <div class="wrap faq-grid">
-          <div><p class="kicker">10 / Questions</p><h2 class="title">Questions, answered.</h2></div>
+          <div><p class="kicker">06 / Questions</p><h2 class="title">Questions, answered.</h2></div>
           <div class="qa">
             <details><summary><span>01</span>What can I fly on Tessera?</summary><p>R&amp;D and production runs that benefit from microgravity: crystals, materials, fibers, films, cultures and tissues. We scope each campaign with your team.</p></details>
             <details><summary><span>02</span>Do I need an astronaut?</summary><p>No. Tessera is autonomous. Robotics run your protocol and stream data back in real time.</p></details>
@@ -232,9 +158,9 @@
       </section>
 
       <!-- 11 / CONTACT -->
-      <section class="s s-dark contact" id="contact" data-hud="11" data-label="Join">
+      <section class="s s-dark contact" id="contact" data-hud="07" data-label="Join">
         <div class="wrap">
-          <p class="kicker">11 / Join the mission</p>
+          <p class="kicker">07 / Join the mission</p>
           <h2 class="display contact-title" data-split>You design the experiment. We fly it.</h2>
           <p class="lede">Plan your campaign with our team.</p>
           <a class="btn btn-solid" data-v2="contact/" href="contact/">Join the mission <span aria-hidden="true">↗</span></a>
